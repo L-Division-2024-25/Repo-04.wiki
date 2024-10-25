@@ -1,0 +1,7 @@
+|SL NO|NAME|ROLL NO|USN|EMAIL ID|PHONE NO|
+|--|-----|----|----|----|-------|
+|1|BHAVANI|1207|01fe24bec168|01fe24bec168@kletech.ac.in|9606696344|
+|2|SHRINIVAS|1209|01fe24bec170|01fe24bec170@kletech.ac.in|8884574996|
+|3|FAREEHA|1246|01fe24bec202|01fe24bec202@kletech.ac.in|9980162245|
+|4|SAHANA|1254|01fe24bec025|01fe24bec025@kletech.ac.in|9110678990|
+|5|YASHWANT|1256|01fe24bec027|01fe24bec027@kletech.ac.in|8660690319|
