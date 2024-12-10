@@ -8,4 +8,8 @@
 ![WhatsApp Image 2024-12-09 at 7 43 54 PM](https://github.com/user-attachments/assets/334acf54-e81f-402a-82a7-fe7845f4e8d8)
 # 3D MODEL LINK
 https://cad.onshape.com/documents/f1df1f7d2fa7dba054c50a20/w/4c0a83a2c142e788f1254b46/e/e5eebb1710a74aab7b0d9b13?renderMode=0&uiState=6756f5f896941c50dfd5154a
+# CIRCUIT DIAGRAM
+# FLOW CHART
+![WhatsApp Image 2024-12-08 at 5 19 02 AM](https://github.com/user-attachments/assets/90189a69-8b8a-4160-b24b-b886f51f4d41)
+# BILL OF MATERIALS
 
